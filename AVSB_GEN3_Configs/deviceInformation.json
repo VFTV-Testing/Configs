@@ -416,9 +416,9 @@
         "Country": "DE_DVBC"
     },
     "X117-AL-PORT1-GEN4_SGM-FUT-AL_PROD-DVBC": {
-        "sprintNo": "67.02+432608.047.00020",
+        "sprintNo": "67.02+432611.048.00002",
         "Cver": "0.67.02",
-        "firmwareVersion": "432608.047.00020",
+        "firmwareVersion": "432611.048.00002",
         "appVersion": "0.67.02",
         "Hardware": "GEN4_SGM",
         "Country": "AL_DVBC"
@@ -432,9 +432,9 @@
         "Country": "AL_DVBC"
     },
     "X117-AL-PORT3-GEN4_SGM-FUT-AL_PROD-DVBC": {
-        "sprintNo": "67.02+432608.047.00020",
+        "sprintNo": "67.02+432611.048.00002",
         "Cver": "0.67.02",
-        "firmwareVersion": "432608.047.00020",
+        "firmwareVersion": "432611.048.00002",
         "appVersion": "0.67.02",
         "Hardware": "GEN4_SGM",
         "Country": "AL_DVBC"
