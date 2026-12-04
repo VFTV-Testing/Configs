@@ -328,9 +328,9 @@
         "Country": "DE_DVBC"
     },
     "X114-GER-PORT2-GEN4_SGM-FUT-DE_PROD-DVBC": {
-        "sprintNo": "67.02+432608.047.00020",
+        "sprintNo": "67.02+432611.048.00002",
         "Cver": "0.67.02",
-        "firmwareVersion": "432608.047.00020",
+        "firmwareVersion": "432611.048.00002",
         "appVersion": "0.67.02",
         "Hardware": "GEN4_SGM",
         "Country": "DE_DVBC"
@@ -400,9 +400,9 @@
         "Country": "DE_OTT"
     },
     "X116-GER-PORT3-GEN4_SGM-FUT_LPDDR4GB-DE_PROD-OTT": {
-        "sprintNo": "67.02+432608.047.00020",
+        "sprintNo": "67.02+432611.048.00002",
         "Cver": "0.67.02",
-        "firmwareVersion": "432608.047.00020",
+        "firmwareVersion": "432611.048.00002",
         "appVersion": "0.67.02",
         "Hardware": "GEN4_SGM",
         "Country": "DE_OTT"
