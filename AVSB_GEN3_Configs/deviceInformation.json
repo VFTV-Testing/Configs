@@ -176,17 +176,17 @@
         "Country": "PT_MCAST"
     },
     "X108-POR-PORT3-GEN4_SGM-FUT-PT_PROD-MCAST": {
-        "sprintNo": "67.02+442608.047.00022",
+        "sprintNo": "67.02+442611.048.00004",
         "Cver": "0.67.02",
-        "firmwareVersion": "442608.047.00022",
+        "firmwareVersion": "442611.048.00004",
         "appVersion": "0.67.02",
         "Hardware": "GEN4_SGM",
         "Country": "PT_MCAST"
     },
     "X108-POR-PORT4-GEN4_SGM-FUT-PT_PROD-MCAST": {
-        "sprintNo": "67.02+442608.047.00022",
+        "sprintNo": "67.02+442611.048.00004",
         "Cver": "0.67.02",
-        "firmwareVersion": "442608.047.00022",
+        "firmwareVersion": "442611.048.00004",
         "appVersion": "0.67.02",
         "Hardware": "GEN4_SGM",
         "Country": "PT_MCAST"
