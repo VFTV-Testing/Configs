@@ -216,9 +216,9 @@
         "Country": "CZ_DVBC"
     },
     "X109-CZ-PORT4-GEN4_Mini_ZTE-FUT-CZ_PROD-OTT": {
-        "sprintNo": "67.02+4.2604.48",
+        "sprintNo": "67.02+4.2604.52",
         "Cver": "0.67.02",
-        "firmwareVersion": "4.2604.48",
+        "firmwareVersion": "4.2604.52",
         "appVersion": "0.67.02",
         "Hardware": "GEN4_Mini_ZTE",
         "Country": "CZ_OTT"
