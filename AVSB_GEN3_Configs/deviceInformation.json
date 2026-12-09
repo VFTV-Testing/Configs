@@ -96,34 +96,34 @@
         "Country": "DE_DVBC"
     },
     "X106-IE-PORT1-GEN4_Mini_ZTE-Alpha-IE_PROD-OTT": {
-        "sprintNo": "67.01+4.2604.50",
-        "Cver": "0.67.01",
-        "firmwareVersion": "4.2604.50",
-        "appVersion": "0.67.01",
+        "sprintNo": "67.02+4.2604.52",
+        "Cver": "0.67.02",
+        "firmwareVersion": "4.2604.52",
+        "appVersion": "0.67.02",
         "Hardware": "GEN4_Mini_ZTE",
         "Country": "IE_OTT"
     },
     "X106-IE-PORT2-GEN4_Mini_ZTE-Alpha-IE_PROD-OTT": {
-        "sprintNo": "67.01+4.2604.50",
-        "Cver": "0.67.01",
-        "firmwareVersion": "4.2604.50",
-        "appVersion": "0.67.01",
+        "sprintNo": "67.02+4.2604.52",
+        "Cver": "0.67.02",
+        "firmwareVersion": "4.2604.52",
+        "appVersion": "0.67.02",
         "Hardware": "GEN4_Mini_ZTE",
         "Country": "IE_OTT"
     },
     "X106-IE-PORT3-GEN4_Mini_ZTE-Alpha-IE_PROD-OTT": {
-        "sprintNo": "67.01+4.2604.50",
-        "Cver": "0.67.01",
-        "firmwareVersion": "4.2604.50",
-        "appVersion": "0.67.01",
+        "sprintNo": "67.02+4.2604.52",
+        "Cver": "0.67.02",
+        "firmwareVersion": "4.2604.52",
+        "appVersion": "0.67.02",
         "Hardware": "GEN4_Mini_ZTE",
         "Country": "IE_OTT"
     },
     "X106-IE-PORT4-GEN4_Mini_ZTE-Alpha-IE_PROD-OTT": {
-        "sprintNo": "67.01+4.2604.50",
-        "Cver": "0.67.01",
-        "firmwareVersion": "4.2604.50",
-        "appVersion": "0.67.01",
+        "sprintNo": "67.02+4.2604.52",
+        "Cver": "0.67.02",
+        "firmwareVersion": "4.2604.52",
+        "appVersion": "0.67.02",
         "Hardware": "GEN4_Mini_ZTE",
         "Country": "IE_OTT"
     },
