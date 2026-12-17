@@ -208,9 +208,9 @@
         "Country": "CZ_DVBC"
     },
     "X109-CZ-PORT3-GEN3-FUT-CZ_PROD-DVBC": {
-        "sprintNo": "67.02+2.2405.170",
+        "sprintNo": "67.02+2.2405.180",
         "Cver": "0.67.02",
-        "firmwareVersion": "2.2405.170",
+        "firmwareVersion": "2.2405.180",
         "appVersion": "0.67.02",
         "Hardware": "GEN3",
         "Country": "CZ_DVBC"
@@ -464,9 +464,9 @@
         "Country": "CZ_DVBC"
     },
     "X118-CZ-PORT3-AVSB-FUT-CZ_PROD-DVBC": {
-        "sprintNo": "67.02+2.2405.170",
+        "sprintNo": "67.02+2.2405.180",
         "Cver": "0.67.02",
-        "firmwareVersion": "2.2405.170",
+        "firmwareVersion": "2.2405.180",
         "appVersion": "0.67.02",
         "Hardware": "AVSB",
         "Country": "CZ_DVBC"
