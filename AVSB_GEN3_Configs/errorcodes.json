@@ -45,25 +45,25 @@
   ],
   "block_text": {
     "ces": [
-      "No se puede","No es posible"
+      "No se puede","No es posible","Nelze převínout zpět"
     ],
     "deu": [
-      "nicht","für diese","Vorspulen ist","lizenzrechtlichen"
+      "nicht","für diese","Vorspulen ist","lizenzrechtlichen","Zurückspulen"
     ],
     "ell": [
-      "περιεχ","δυνατή","περιεχ","Η ενέργεια επαναφοράς δεν εἶναι διαθέσιµη για το τρέχον περιεχόµενο"
+      "περιεχ","δυνατή","περιεχ","Η ενέργεια επαναφοράς δεν εἶναι διαθέσιµη για το τρέχον περιεχόµενο","Δεν είναι δυνατή"
     ],
     "eng": [
-      "available"
+      "available","Unable to rewind"
     ],
     "por": [
-      "disponíve","limite de recuo","Indisponível"
+      "disponíve","limite de recuo","Indisponível","limite de recuo"
     ],
     "spa": [
-      "No se puede","No es posible"
+      "No se puede","No es posible","No es posible retroceder"
     ],
     "sqi": [
-      "nuk ofrohet","licencë"
+      "nuk ofrohet","licencë","nuk ofrohet"
     ]
   }
 }
